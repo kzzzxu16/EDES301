@@ -1,0 +1,4 @@
+(fp_lib_table
+(version 7)
+(lib (name "EtchASketch") (type "KiCad") (uri "${KIPRJMOD}/EtchASketch.pretty") (options "") (descr "EDES 301 project library"))
+)

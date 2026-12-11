@@ -1,0 +1,1738 @@
+(kicad_sch (version 20250610) (generator "eeschema") (uuid "417bed52-d13b-49a0-a072-4e782f2a746d") (paper "A4")(title_block (title "Etch-a-Sketch carrier") (date "2026-12-07") (rev "1A") (company "Kathy Xu / EDES 301"))
+(lib_symbols
+(symbol "EtchASketch:PocketBeagle_Carrier" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 19.05 0) (effects (font (size 1 1))))(property "Value" "PocketBeagle_Carrier" (at 0 17.78 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:BeagleBoard_PocketBeagle" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(symbol "PocketBeagle_Carrier_0_1" (rectangle (start -22.86 16.51) (end 22.86 -16.51) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "PocketBeagle_Carrier_1_1" (pin power_out line (at -27.94 13.97 0) (length 5.08) (name "P1.24 VOUT 5V" (effects (font (size 1 1)))) (number "24" (effects (font (size 0.8 0.8))))) (pin power_out line (at -27.94 11.43 0) (length 5.08) (name "P1.14 VOUT 3V3" (effects (font (size 1 1)))) (number "14" (effects (font (size 0.8 0.8))))) (pin passive line (at -27.94 8.89 0) (length 5.08) (name "P1.16 GND" (effects (font (size 1 1)))) (number "16" (effects (font (size 0.8 0.8))))) (pin passive line (at -27.94 6.35 0) (length 5.08) (name "P1.17 VREFN" (effects (font (size 1 1)))) (number "17" (effects (font (size 0.8 0.8))))) (pin power_out line (at -27.94 3.81 0) (length 5.08) (name "P1.18 VREFP" (effects (font (size 1 1)))) (number "18" (effects (font (size 0.8 0.8))))) (pin input line (at -27.94 1.27 0) (length 5.08) (name "P1.19 AIN0" (effects (font (size 1 1)))) (number "19" (effects (font (size 0.8 0.8))))) (pin input line (at -27.94 -1.27 0) (length 5.08) (name "P1.21 AIN1" (effects (font (size 1 1)))) (number "21" (effects (font (size 0.8 0.8))))) (pin input line (at -27.94 -3.81 0) (length 5.08) (name "P2.10 GPIO52" (effects (font (size 1 1)))) (number "46" (effects (font (size 0.8 0.8))))) (pin input line (at -27.94 -6.35 0) (length 5.08) (name "P2.17 GPIO65" (effects (font (size 1 1)))) (number "53" (effects (font (size 0.8 0.8))))) (pin output line (at -27.94 -8.89 0) (length 5.08) (name "P2.19 GPIO27" (effects (font (size 1 1)))) (number "55" (effects (font (size 0.8 0.8))))) (pin output line (at -27.94 -11.43 0) (length 5.08) (name "P2.20 GPIO64" (effects (font (size 1 1)))) (number "56" (effects (font (size 0.8 0.8))))) (pin output line (at -27.94 -13.97 0) (length 5.08) (name "P2.22 GPIO46" (effects (font (size 1 1)))) (number "58" (effects (font (size 0.8 0.8))))) (pin output line (at 27.94 13.97 180) (length 5.08) (name "P1.06 SPI0 CS" (effects (font (size 1 1)))) (number "6" (effects (font (size 0.8 0.8))))) (pin output line (at 27.94 11.43 180) (length 5.08) (name "P1.08 SPI0 CLK" (effects (font (size 1 1)))) (number "8" (effects (font (size 0.8 0.8))))) (pin input line (at 27.94 8.89 180) (length 5.08) (name "P1.10 SPI0 MISO" (effects (font (size 1 1)))) (number "10" (effects (font (size 0.8 0.8))))) (pin output line (at 27.94 6.35 180) (length 5.08) (name "P1.12 SPI0 MOSI" (effects (font (size 1 1)))) (number "12" (effects (font (size 0.8 0.8))))) (pin output line (at 27.94 3.81 180) (length 5.08) (name "P1.04 GPIO89" (effects (font (size 1 1)))) (number "4" (effects (font (size 0.8 0.8))))) (pin output line (at 27.94 1.27 180) (length 5.08) (name "P1.03 DRVVBUS" (effects (font (size 1 1)))) (number "3" (effects (font (size 0.8 0.8))))) (pin passive line (at 27.94 -1.27 180) (length 5.08) (name "P1.05 USB1 VBUS" (effects (font (size 1 1)))) (number "5" (effects (font (size 0.8 0.8))))) (pin passive line (at 27.94 -3.81 180) (length 5.08) (name "P1.07 VIN USB" (effects (font (size 1 1)))) (number "7" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at 27.94 -6.35 180) (length 5.08) (name "P1.09 USB1 D-" (effects (font (size 1 1)))) (number "9" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at 27.94 -8.89 180) (length 5.08) (name "P1.11 USB1 D+" (effects (font (size 1 1)))) (number "11" (effects (font (size 0.8 0.8))))) (pin input line (at 27.94 -11.43 180) (length 5.08) (name "P1.13 USB1 ID" (effects (font (size 1 1)))) (number "13" (effects (font (size 0.8 0.8))))) (pin passive line (at 27.94 -13.97 180) (length 5.08) (name "P1.15 USB1 GND" (effects (font (size 1 1)))) (number "15" (effects (font (size 0.8 0.8)))))))
+(symbol "EtchASketch:Adafruit_1770_SPI" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "DS" (at 0 16.51 0) (effects (font (size 1 1))))(property "Value" "Adafruit_1770_SPI" (at 0 15.24 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:Adafruit_1770_SPI" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(symbol "Adafruit_1770_SPI_0_1" (rectangle (start -12.7 13.97) (end 12.7 -13.97) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Adafruit_1770_SPI_1_1" (pin passive line (at -17.78 11.43 0) (length 5.08) (name "GND" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -17.78 8.89 0) (length 5.08) (name "VIN" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8))))) (pin passive line (at -17.78 6.35 0) (length 5.08) (name "3V3 OUT" (effects (font (size 1 1)))) (number "3" (effects (font (size 0.8 0.8))))) (pin passive line (at -17.78 3.81 0) (length 5.08) (name "CLK" (effects (font (size 1 1)))) (number "4" (effects (font (size 0.8 0.8))))) (pin output line (at -17.78 1.27 0) (length 5.08) (name "MISO" (effects (font (size 1 1)))) (number "5" (effects (font (size 0.8 0.8))))) (pin passive line (at -17.78 -1.27 0) (length 5.08) (name "MOSI" (effects (font (size 1 1)))) (number "6" (effects (font (size 0.8 0.8))))) (pin passive line (at -17.78 -3.81 0) (length 5.08) (name "CS" (effects (font (size 1 1)))) (number "7" (effects (font (size 0.8 0.8))))) (pin passive line (at -17.78 -6.35 0) (length 5.08) (name "D/C" (effects (font (size 1 1)))) (number "8" (effects (font (size 0.8 0.8))))) (pin passive line (at -17.78 -8.89 0) (length 5.08) (name "RST" (effects (font (size 1 1)))) (number "9" (effects (font (size 0.8 0.8))))) (pin passive line (at -17.78 -11.43 0) (length 5.08) (name "LITE" (effects (font (size 1 1)))) (number "10" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 11.43 180) (length 5.08) (name "Y+" (effects (font (size 1 1)))) (number "11" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 8.89 180) (length 5.08) (name "X+" (effects (font (size 1 1)))) (number "12" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 6.35 180) (length 5.08) (name "Y-" (effects (font (size 1 1)))) (number "13" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 3.81 180) (length 5.08) (name "X-" (effects (font (size 1 1)))) (number "14" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 1.27 180) (length 5.08) (name "IM3" (effects (font (size 1 1)))) (number "15" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 -1.27 180) (length 5.08) (name "IM2" (effects (font (size 1 1)))) (number "16" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 -3.81 180) (length 5.08) (name "IM1" (effects (font (size 1 1)))) (number "17" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 -6.35 180) (length 5.08) (name "IM0" (effects (font (size 1 1)))) (number "18" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 -8.89 180) (length 5.08) (name "SD CS" (effects (font (size 1 1)))) (number "19" (effects (font (size 0.8 0.8))))) (pin passive line (at 17.78 -11.43 180) (length 5.08) (name "SD DET" (effects (font (size 1 1)))) (number "20" (effects (font (size 0.8 0.8)))))))
+(symbol "EtchASketch:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EtchASketch:R_0805_2012Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "EtchASketch:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EtchASketch:C_0805_2012Metric"
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "EtchASketch:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EtchASketch:LED_D3.0mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "EtchASketch:Potentiometer"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "RV"
+			(at -4.445 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_Potentiometer"
+			(at -2.54 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EtchASketch:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "POT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "resistor variable"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Potentiometer*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Potentiometer_0_1"
+			(rectangle
+				(start 1.016 2.54)
+				(end -1.016 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.143 0) (xy 2.286 0.508) (xy 2.286 -0.508) (xy 1.143 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 1.524 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Potentiometer_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "EtchASketch:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EtchASketch:SW_PUSH_6mm"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "EtchASketch:USB_A"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at -5.08 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USB_A"
+			(at -5.08 8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EtchASketch:USB_A_Kycon_KUSBX-AS1N-B_Horizontal"
+			(at 3.81 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 3.81 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB Type A connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector USB"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "USB*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "USB_A_0_1"
+			(rectangle
+				(start -5.08 -7.62)
+				(end 5.08 7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(circle
+				(center -3.81 2.159)
+				(radius 0.635)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.175 2.159) (xy -2.54 2.159) (xy -1.27 3.429) (xy -0.635 3.429)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 2.159) (xy -1.905 2.159) (xy -1.27 0.889) (xy 0 0.889)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.524 4.826)
+				(end -4.318 5.334)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 4.572)
+				(end -4.572 5.842)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -0.635 3.429)
+				(radius 0.381)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -0.127 -7.62)
+				(end 0.127 -6.858)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 0.254 1.27)
+				(end -0.508 0.508)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 2.794) (xy 0.635 1.524) (xy 1.905 2.159) (xy 0.635 2.794)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 5.08 4.953)
+				(end 4.318 5.207)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 5.08 -0.127)
+				(end 4.318 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 5.08 -2.667)
+				(end 4.318 -2.413)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "USB_A_1_1"
+			(polyline
+				(pts
+					(xy -1.905 2.159) (xy 0.635 2.159)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 7.62 5.08 180)
+				(length 2.54)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "D-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "D+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -10.16 90)
+				(length 2.54)
+				(name "Shield"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "EtchASketch:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "EtchASketch:TPS2051C" (pin_names (offset 0.8)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 7.62 0) (effects (font (size 1 1))))(property "Value" "TPS2051C" (at 0 6.35 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:SOT-23-5" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(symbol "TPS2051C_0_1" (rectangle (start -12.7 5.08) (end 12.7 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "TPS2051C_1_1" (pin power_in line (at -17.78 2.54 0) (length 5.08) (name "IN" (effects (font (size 1 1)))) (number "5" (effects (font (size 0.8 0.8))))) (pin input line (at -17.78 0.0 0) (length 5.08) (name "EN" (effects (font (size 1 1)))) (number "4" (effects (font (size 0.8 0.8))))) (pin passive line (at -17.78 -2.54 0) (length 5.08) (name "GND" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8))))) (pin power_out line (at 17.78 1.27 180) (length 5.08) (name "OUT" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin open_collector line (at 17.78 -1.27 180) (length 5.08) (name "FAULT" (effects (font (size 1 1)))) (number "3" (effects (font (size 0.8 0.8)))))))
+(symbol "EtchASketch:USB_Bulk_Cap"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EtchASketch:CP_Elec_6.3x7.7"
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "USB_Bulk_Cap_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "USB_Bulk_Cap_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(text "POCKETBEAGLE AND DISPLAY" (at 21.59 25.4 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "b1eb88e1-f373-4a7c-8b8e-67bd9f0d1b1a"))
+(text "USER INPUTS AND RGB INDICATORS" (at 167.64 25.4 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "58c43190-0968-4a32-9f7f-279fa23b2f9c"))
+(symbol (lib_id "EtchASketch:PocketBeagle_Carrier") (at 66.04 55.88 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6d387e51-df42-4d55-8c06-60e2a378955c") (property "Reference" "U1" (at 66.04 34.290000000000006 0) (effects (font (size 1 1))))(property "Value" "PocketBeagle" (at 66.04 35.940000000000005 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:BeagleBoard_PocketBeagle" (at 66.04 55.88 0) (effects (font (size 1 1)) (hide yes))) (pin "24" (uuid "ed8107d2-dc12-4dac-88f4-934d27962a6a")) (pin "14" (uuid "8efe6c38-b434-4bc2-a176-fc68d7df6732")) (pin "16" (uuid "6da8b130-cb4d-484b-9f72-c72ed976badc")) (pin "17" (uuid "b343db6b-6af1-48e0-8efd-43584ceda938")) (pin "18" (uuid "39d9723e-2c41-4c53-bed9-4520580c6e12")) (pin "19" (uuid "d798bcc2-33f2-443b-93f1-be9295dd17ff")) (pin "21" (uuid "a4f7120b-0fc2-4ea6-9a8c-d2f8cccac64d")) (pin "46" (uuid "40bc4dc3-cfa7-4d0f-b147-edb5e322fd20")) (pin "53" (uuid "b319aaad-39f8-493a-89f3-b605a697b205")) (pin "55" (uuid "a3f37fff-c42d-47b2-857d-5b5996f074cb")) (pin "56" (uuid "6ca57aaf-81b6-45f9-bd47-d02441a7d3c4")) (pin "58" (uuid "69e774aa-f365-456e-9c36-b7afcfdc9fad")) (pin "6" (uuid "79658852-e7cb-4593-8cb6-64c5f032aa77")) (pin "8" (uuid "8e62670f-0346-4e42-8f60-6aa6b35a03d6")) (pin "10" (uuid "d86a0214-c316-4563-b39d-d279c5b3df67")) (pin "12" (uuid "961cab52-db56-4afb-89a7-648337667c24")) (pin "4" (uuid "ee98b9aa-e3a1-4a50-9ad5-3f32a5598a84")) (pin "3" (uuid "616ae76b-585f-47e0-9c41-41a487c78d35")) (pin "5" (uuid "be92e0cd-d1b1-48e5-871e-6e41d9dad327")) (pin "7" (uuid "a3dbea6a-c186-44e0-bc85-7f0b35009da8")) (pin "9" (uuid "de1c9c3a-87bc-47f2-b7f9-e68ab160553c")) (pin "11" (uuid "b98082ef-261f-4db5-9289-5101f990570e")) (pin "13" (uuid "5496c3c9-b299-4799-8248-0e1f91609d94")) (pin "15" (uuid "c6bee63c-9845-4462-8ae0-a8451aac3e5a")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "U1") (unit 1)))))
+(wire (pts (xy 38.1 41.91) (xy 27.94 41.91)) (stroke (width 0) (type default)) (uuid "d4af770f-8efb-417e-9e69-2fa03b95c831"))
+(label "TFT_5V" (at 27.94 41.91 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "b38a6be0-3455-4c26-93ed-3378b7651b00"))
+(wire (pts (xy 38.1 44.45) (xy 27.94 44.45)) (stroke (width 0) (type default)) (uuid "189cd769-e2f3-47df-b7a5-4f4ba285e88a"))
+(label "3V3" (at 27.94 44.45 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "b8d3ef48-d58c-49a7-a650-f6d41efaf1e6"))
+(wire (pts (xy 38.1 46.99) (xy 27.94 46.99)) (stroke (width 0) (type default)) (uuid "aa2f5488-1cef-496c-af49-5a31b47e3cd0"))
+(label "GND" (at 27.94 46.99 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "9929e7b2-b17a-4a91-97dc-4dc14b169a32"))
+(wire (pts (xy 38.1 49.53) (xy 27.94 49.53)) (stroke (width 0) (type default)) (uuid "43961253-5fed-44ae-8a05-e4d723ed55a1"))
+(label "AGND" (at 27.94 49.53 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "80274a95-8d7c-45e6-9dcb-bea479004afb"))
+(wire (pts (xy 38.1 52.07) (xy 27.94 52.07)) (stroke (width 0) (type default)) (uuid "96aaedb0-162e-4ec2-aa07-92c28a895ed3"))
+(label "POT_1V8" (at 27.94 52.07 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "6e7f4b7d-183e-428f-a02c-32454a00b3d1"))
+(wire (pts (xy 38.1 54.61) (xy 27.94 54.61)) (stroke (width 0) (type default)) (uuid "f4fbf259-5945-485b-b2f0-04dd73d57580"))
+(label "KNOB_X" (at 27.94 54.61 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "419b68b4-127b-49cf-92ba-c602146eadb7"))
+(wire (pts (xy 38.1 57.15) (xy 27.94 57.15)) (stroke (width 0) (type default)) (uuid "9950dcdd-1725-4ea8-bdba-4a3654ab90f8"))
+(label "KNOB_Y" (at 27.94 57.15 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "27537c63-4ca2-4408-bc54-d94bc4d23072"))
+(wire (pts (xy 38.1 59.69) (xy 27.94 59.69)) (stroke (width 0) (type default)) (uuid "a8df7a52-1bcd-4e7a-9cd5-13c5ff8362a3"))
+(label "RESET_SW" (at 27.94 59.69 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "ca9a065c-7f66-478d-9f92-94d94c3f5f46"))
+(wire (pts (xy 38.1 62.23) (xy 27.94 62.23)) (stroke (width 0) (type default)) (uuid "fca2f94a-5869-440a-bd90-47044b2a7ef1"))
+(label "COLOR_SW" (at 27.94 62.23 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "27070767-345c-4144-a4e4-5d502b1ff1d2"))
+(wire (pts (xy 38.1 64.77) (xy 27.94 64.77)) (stroke (width 0) (type default)) (uuid "6704b8bb-1534-47fe-a178-89b085b03937"))
+(label "LED_R" (at 27.94 64.77 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "445a2d54-4bfa-4847-aa34-8f3fd59587a5"))
+(wire (pts (xy 38.1 67.31) (xy 27.94 67.31)) (stroke (width 0) (type default)) (uuid "4e315af0-8a8a-4d22-a97f-fda288c02493"))
+(label "LED_G" (at 27.94 67.31 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "db0a280b-dc3a-45cf-aa6b-e4be31b1d253"))
+(wire (pts (xy 38.1 69.85) (xy 27.94 69.85)) (stroke (width 0) (type default)) (uuid "2c36a525-a2e4-4bf0-809a-97a68a65bf98"))
+(label "LED_B" (at 27.94 69.85 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "f25c525b-3e4b-451d-a834-a590ac9b12f5"))
+(wire (pts (xy 93.98 41.91) (xy 104.14 41.91)) (stroke (width 0) (type default)) (uuid "65a1232b-5334-4865-90b8-6ff95be269b7"))
+(label "TFT_CS" (at 104.14 41.91 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "48db7836-1226-441e-9096-687abc8f2d68"))
+(wire (pts (xy 93.98 44.45) (xy 104.14 44.45)) (stroke (width 0) (type default)) (uuid "4ee015b6-7bbb-45b4-9a0f-e3d026d386b3"))
+(label "SPI_SCK" (at 104.14 44.45 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "49aad434-5a7d-412d-a64e-b1177dd13600"))
+(wire (pts (xy 93.98 46.99) (xy 104.14 46.99)) (stroke (width 0) (type default)) (uuid "463878e6-166c-4aa0-89f2-e5302fe9adaf"))
+(label "SPI_MISO" (at 104.14 46.99 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "7a8feba5-156b-4b13-8b96-8babcf647eec"))
+(wire (pts (xy 93.98 49.53) (xy 104.14 49.53)) (stroke (width 0) (type default)) (uuid "bf698795-ca41-4363-8a17-7451d948abac"))
+(label "SPI_MOSI" (at 104.14 49.53 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "6c25e2c3-c195-4852-8820-2cb8dbf44798"))
+(wire (pts (xy 93.98 52.07) (xy 104.14 52.07)) (stroke (width 0) (type default)) (uuid "a54bc259-bfe6-4792-8986-53c799dcbe03"))
+(label "TFT_DC" (at 104.14 52.07 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "9405a362-8c99-4897-8496-64de5c37f67a"))
+(wire (pts (xy 93.98 54.61) (xy 104.14 54.61)) (stroke (width 0) (type default)) (uuid "1c9297b6-13f3-4027-9082-68990b579e83"))
+(label "USB_EN" (at 104.14 54.61 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "f283f03c-e4d9-4081-a596-329e210a0a3b"))
+(wire (pts (xy 93.98 57.15) (xy 104.14 57.15)) (stroke (width 0) (type default)) (uuid "2003e326-02b5-498c-88f7-554e0408e0cb"))
+(label "USB_VBUS" (at 104.14 57.15 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "e4d1af4d-120a-48e1-9d9a-c6fd4c92e7e0"))
+(wire (pts (xy 93.98 59.69) (xy 104.14 59.69)) (stroke (width 0) (type default)) (uuid "84dc911a-9c3f-48e8-8cc0-c44e3fe0655e"))
+(label "USB_IN_5V" (at 104.14 59.69 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "d6016180-7b47-464b-8520-f350b69ba055"))
+(wire (pts (xy 93.98 62.23) (xy 104.14 62.23)) (stroke (width 0) (type default)) (uuid "55e0aae1-4527-4c50-b8b8-cbe791410df9"))
+(label "USB_D-" (at 104.14 62.23 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "91540880-9f35-4d05-b187-71a901d764a9"))
+(wire (pts (xy 93.98 64.77) (xy 104.14 64.77)) (stroke (width 0) (type default)) (uuid "de97b6a9-faa3-4c3a-88c1-9eb5d17b6290"))
+(label "USB_D+" (at 104.14 64.77 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "fa6e5089-e70c-4252-be43-89137787a0c4"))
+(wire (pts (xy 93.98 67.31) (xy 104.14 67.31)) (stroke (width 0) (type default)) (uuid "1a9ee4ad-307a-4ac8-bdb8-cab6f4c6cd4c"))
+(label "GND" (at 104.14 67.31 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "c8728ec2-9fc9-4cc1-905f-b9535fe98c24"))
+(wire (pts (xy 93.98 69.85) (xy 104.14 69.85)) (stroke (width 0) (type default)) (uuid "6da75ee7-817c-4ba2-a231-ea4ae56b631c"))
+(label "GND" (at 104.14 69.85 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "22374333-0a95-4910-b4f6-f6852da1e443"))
+(symbol (lib_id "EtchASketch:Adafruit_1770_SPI") (at 68.58 106.68 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e90b0251-6628-43fc-94cf-4486b8f598dc") (property "Reference" "DS1" (at 68.58 87.63000000000001 0) (effects (font (size 1 1))))(property "Value" "Adafruit #1770 SPI TFT" (at 68.58 89.28000000000002 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:Adafruit_1770_SPI" (at 68.58 106.68 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "60361fca-996d-4970-84d5-26462444a2ae")) (pin "2" (uuid "8806e49a-01c9-4bb1-8742-a9abc6b6cd11")) (pin "3" (uuid "a3f2d2e5-698f-483e-9bfd-19acb59b929e")) (pin "4" (uuid "25e6deff-9c28-43c4-8f4a-bc1343c29f87")) (pin "5" (uuid "fa7f5045-f4e7-4bef-bc5b-051e54e52f86")) (pin "6" (uuid "b2cf34fd-f135-4c7f-b71b-b8fdba56a443")) (pin "7" (uuid "6c321228-2e85-4689-8fd7-9c222ab473dd")) (pin "8" (uuid "56268b85-0910-4318-b3c7-0f1c09ffba52")) (pin "9" (uuid "cc2b85a1-b2ba-4429-beeb-f05c1d63604a")) (pin "10" (uuid "c2ee0b99-bc66-43a5-88df-a043a50637c8")) (pin "11" (uuid "7ba25226-f20b-4aec-967e-6e74dddc2fcd")) (pin "12" (uuid "c6cc6d4b-9b57-4266-86b5-0ceaff7db0ca")) (pin "13" (uuid "aa60be34-f547-4e7b-bd55-faeef9fac933")) (pin "14" (uuid "bb47e204-8ef1-4d14-b5cb-4b3f4506fb1b")) (pin "15" (uuid "c2a70856-33a2-41bc-8331-778eb54e509c")) (pin "16" (uuid "8742467e-9d8c-47f5-8033-24050db06cd8")) (pin "17" (uuid "2ef5128f-3de7-4df0-bdf0-5be92a32bb73")) (pin "18" (uuid "8216220b-387e-45e2-9571-c683d3247b5c")) (pin "19" (uuid "4687abe6-71fe-4b9d-8f6c-da3713fd9578")) (pin "20" (uuid "9f378d42-e409-46b9-b48e-2876e5684317")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "DS1") (unit 1)))))
+(wire (pts (xy 50.8 95.25) (xy 40.64 95.25)) (stroke (width 0) (type default)) (uuid "035d4f95-9b24-4032-abb4-a4bed017f146"))
+(label "GND" (at 40.64 95.25 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "d6406db2-02f1-4ae5-8e75-2f1e6c1c1856"))
+(wire (pts (xy 50.8 97.79) (xy 40.64 97.79)) (stroke (width 0) (type default)) (uuid "e0474f0c-26d7-4886-bd8f-4cc63ca8d481"))
+(label "TFT_5V" (at 40.64 97.79 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "f18eef27-fdb1-40fe-ab68-b62ba9aa5b2c"))
+(no_connect (at 50.8 100.33) (uuid "56414f7c-249a-43ad-a150-09c17629edd7"))
+(wire (pts (xy 50.8 102.87) (xy 40.64 102.87)) (stroke (width 0) (type default)) (uuid "f8a79812-11f8-45b7-9a97-b8659c1a2e18"))
+(label "SPI_SCK" (at 40.64 102.87 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "3d4470d8-71be-4bcf-9c55-9475a8cff4bc"))
+(wire (pts (xy 50.8 105.41) (xy 40.64 105.41)) (stroke (width 0) (type default)) (uuid "880ba101-565b-4736-84e6-82e2a8bf8b41"))
+(label "SPI_MISO" (at 40.64 105.41 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "53909854-ad1c-43e2-b5ef-ac2d7353e6b3"))
+(wire (pts (xy 50.8 107.95) (xy 40.64 107.95)) (stroke (width 0) (type default)) (uuid "314e00d2-d3f4-4151-a07f-2856c5a24845"))
+(label "SPI_MOSI" (at 40.64 107.95 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "00dd833f-7f0e-414c-9f48-6c0208c718a5"))
+(wire (pts (xy 50.8 110.49) (xy 40.64 110.49)) (stroke (width 0) (type default)) (uuid "b48f275c-8b79-47a1-9579-3f1572a73447"))
+(label "TFT_CS" (at 40.64 110.49 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "2fb0faea-0c95-440a-830f-8dc8df98421f"))
+(wire (pts (xy 50.8 113.03) (xy 40.64 113.03)) (stroke (width 0) (type default)) (uuid "99ba00a2-58c7-424c-8d24-19ce133f9063"))
+(label "TFT_DC" (at 40.64 113.03 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "68f70e6b-fdca-4243-b273-94636efe804e"))
+(no_connect (at 50.8 115.57) (uuid "73ad12c7-931b-403d-bcdf-89c6f81dea76"))
+(no_connect (at 50.8 118.11) (uuid "b55908cd-48fd-41b0-ac4a-85c96ac95918"))
+(no_connect (at 86.36 95.25) (uuid "cf8eac3e-811f-4a96-a6dd-068d2abaeab2"))
+(no_connect (at 86.36 97.79) (uuid "a04b8147-97c1-4921-9ec5-cf48e86066af"))
+(no_connect (at 86.36 100.33) (uuid "3264ada5-5525-4514-804b-f73c2dfcf1ac"))
+(no_connect (at 86.36 102.87) (uuid "ebb4e12f-47c3-41cc-9ad1-66f1d3a408e1"))
+(no_connect (at 86.36 105.41) (uuid "a51e937b-8ef1-43ac-bdcd-51857af81ea9"))
+(no_connect (at 86.36 107.95) (uuid "488cdaa5-87fc-4406-9f1a-61d7ab864ad9"))
+(no_connect (at 86.36 110.49) (uuid "0f5a1b21-86f3-4304-ba8e-c27462bcad9e"))
+(no_connect (at 86.36 113.03) (uuid "551504c6-4edc-445c-b267-09bb52ac6643"))
+(no_connect (at 86.36 115.57) (uuid "c0f8d96b-42c4-4bb4-b1c2-4b364eafbd4f"))
+(no_connect (at 86.36 118.11) (uuid "bca6e165-745d-4731-8764-116764c2950a"))
+(text "Set the TFT breakout jumpers for SPI. RST uses onboard reset." (at 22.86 127.0 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "50cf9076-6613-4b74-9f3e-323281948b17"))
+(text "Touch and SD are outside the course design shown here." (at 22.86 130.81 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "d6472a42-1bb6-4c45-b200-c5635c526d54"))
+(symbol (lib_id "EtchASketch:Potentiometer") (at 182.88 48.26 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e38f8517-3754-4677-b3eb-ecd9efe66a4a") (property "Reference" "RV1" (at 182.88 34.26 0) (effects (font (size 1 1))))(property "Value" "10k linear" (at 182.88 35.91 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:Potentiometer_Bourns_PTV09A-1_Single_Vertical" (at 182.88 48.26 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "683ca7ce-2645-4ae0-ab7c-766ce9db088e")) (pin "2" (uuid "2210f702-288d-42fc-a302-7400ad43335b")) (pin "3" (uuid "13d88bb6-32f9-4887-afcb-089d2284aafd")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "RV1") (unit 1)))))
+(wire (pts (xy 182.88 44.45) (xy 182.88 40.64)) (stroke (width 0) (type default)) (uuid "e845de99-deb3-4c88-acb1-c746dbcc33f5"))
+(wire (pts (xy 182.88 40.64) (xy 187.96 40.64)) (stroke (width 0) (type default)) (uuid "edc587c6-c817-4f7d-8304-fd2905d385a2"))
+(label "POT_X_HI" (at 187.96 40.64 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "64963464-9011-4638-b4df-a29eddeaa0af"))
+(wire (pts (xy 186.69 48.26) (xy 196.85 48.26)) (stroke (width 0) (type default)) (uuid "a2527fe3-cdbd-41c7-bf9a-4798eac50ba8"))
+(label "KNOB_X" (at 196.85 48.26 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "6a66294c-5cc5-47ef-98c0-f7ffcaacf066"))
+(wire (pts (xy 182.88 52.07) (xy 182.88 55.88)) (stroke (width 0) (type default)) (uuid "cf780cf7-e2d9-4b61-ab37-1c13adce3e7f"))
+(wire (pts (xy 182.88 55.88) (xy 187.96 55.88)) (stroke (width 0) (type default)) (uuid "8bfb9c35-bf27-41a4-9a3a-bc3b0a1ac4c6"))
+(label "AGND" (at 187.96 55.88 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "d3b0917d-7d2b-41cd-abb8-f7c713abbbff"))
+(symbol (lib_id "EtchASketch:R") (at 208.28 53.34 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d42a8807-8798-4618-84f8-e34604d57326") (property "Reference" "R6" (at 208.28 41.84 0) (effects (font (size 1 1))))(property "Value" "1k" (at 208.28 43.49 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:R_0805_2012Metric" (at 208.28 53.34 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "5c378ae1-274a-49cf-8cd5-097bf0bcd8d1")) (pin "2" (uuid "b9b57534-fe7e-494f-badf-21b4584091fa")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "R6") (unit 1)))))
+(wire (pts (xy 208.28 49.53) (xy 208.28 45.72)) (stroke (width 0) (type default)) (uuid "1487c5bc-2308-4f97-ba9a-3b0272b34674"))
+(wire (pts (xy 208.28 45.72) (xy 213.36 45.72)) (stroke (width 0) (type default)) (uuid "7829df51-25ff-409c-bb79-1513e1936bf1"))
+(label "POT_1V8" (at 213.36 45.72 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "4c87c090-b5b3-458f-a632-19bc6eec76a1"))
+(wire (pts (xy 208.28 57.15) (xy 208.28 60.96)) (stroke (width 0) (type default)) (uuid "e753ab36-1912-4f5f-9240-9d459b4a6689"))
+(wire (pts (xy 208.28 60.96) (xy 213.36 60.96)) (stroke (width 0) (type default)) (uuid "c86c3a4a-db13-4b86-b673-c06e32335213"))
+(label "POT_X_HI" (at 213.36 60.96 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "ab4d6d23-020f-4cd1-8ed9-0f401fb515fe"))
+(symbol (lib_id "EtchASketch:SW_Push") (at 182.88 81.28 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "09c06e81-f89b-45c0-81f8-8449f8d1a63b") (property "Reference" "SW1" (at 182.88 74.93 0) (effects (font (size 1 1))))(property "Value" "Reset" (at 182.88 76.58000000000001 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:SW_PUSH_6mm" (at 182.88 81.28 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "cde474c0-bd24-45d8-b5cb-e5a68e1286f7")) (pin "2" (uuid "4cf46558-6275-4b8b-9fde-c98000476391")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "SW1") (unit 1)))))
+(wire (pts (xy 177.8 81.28) (xy 167.64 81.28)) (stroke (width 0) (type default)) (uuid "1dc417bc-b908-4156-a844-09f3a5353bc2"))
+(label "RESET_SW" (at 167.64 81.28 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "e135a7a7-bb58-4831-ab28-a38b118d946b"))
+(wire (pts (xy 187.96 81.28) (xy 198.12 81.28)) (stroke (width 0) (type default)) (uuid "843724e0-7efe-4fac-b219-2341c9bbe0e3"))
+(label "GND" (at 198.12 81.28 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "ece2bcc6-0d81-485a-80b9-891b293def3a"))
+(symbol (lib_id "EtchASketch:R") (at 200.66 99.06 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6a255658-8608-47cf-a0eb-fcd2ae8f7391") (property "Reference" "R4" (at 200.66 87.56 0) (effects (font (size 1 1))))(property "Value" "10k" (at 200.66 89.21000000000001 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:R_0805_2012Metric" (at 200.66 99.06 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "b1309fe4-b008-4112-85ed-372b423c1e2d")) (pin "2" (uuid "220059b2-d016-41d5-a60b-e74239070682")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "R4") (unit 1)))))
+(wire (pts (xy 200.66 95.25) (xy 200.66 91.44)) (stroke (width 0) (type default)) (uuid "e92230ce-8ee9-49cf-939d-d4a01df55f27"))
+(wire (pts (xy 200.66 91.44) (xy 205.74 91.44)) (stroke (width 0) (type default)) (uuid "62ae0db9-9e29-451a-9ad8-3d4fa29eddf0"))
+(label "3V3" (at 205.74 91.44 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "48e5c6df-71d7-45bc-abb8-3559d87470bd"))
+(wire (pts (xy 200.66 102.87) (xy 200.66 106.68)) (stroke (width 0) (type default)) (uuid "72182c40-fe2a-49f0-825e-1ef0054a1ed5"))
+(wire (pts (xy 200.66 106.68) (xy 205.74 106.68)) (stroke (width 0) (type default)) (uuid "67e8ea65-28a1-4cb4-987c-432008e9bea6"))
+(label "RESET_SW" (at 205.74 106.68 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "ccf5daf7-7655-44d6-8c60-e6ba73dff3d8"))
+(symbol (lib_id "EtchASketch:Potentiometer") (at 238.76 48.26 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b14a58b2-a3b6-4cdc-aabf-0afd4561f762") (property "Reference" "RV2" (at 238.76 34.26 0) (effects (font (size 1 1))))(property "Value" "10k linear" (at 238.76 35.91 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:Potentiometer_Bourns_PTV09A-1_Single_Vertical" (at 238.76 48.26 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "4edc4df0-c621-4147-979b-7a65df9eae59")) (pin "2" (uuid "36147d90-cde9-4627-b9fb-d24cd9e97580")) (pin "3" (uuid "a0843778-51af-4fd0-8012-cc33e7c350a1")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "RV2") (unit 1)))))
+(wire (pts (xy 238.76 44.45) (xy 238.76 40.64)) (stroke (width 0) (type default)) (uuid "86b0ddf9-98ee-4cff-9e50-4a4f6007c445"))
+(wire (pts (xy 238.76 40.64) (xy 243.84 40.64)) (stroke (width 0) (type default)) (uuid "6659f9db-1609-49a9-85f2-5ab327b70b2a"))
+(label "POT_Y_HI" (at 243.84 40.64 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "423b98a4-7ab3-4ab1-8bc2-7122873fd5aa"))
+(wire (pts (xy 242.57 48.26) (xy 252.73 48.26)) (stroke (width 0) (type default)) (uuid "9e394a49-41f1-421b-87b7-0f7340781659"))
+(label "KNOB_Y" (at 252.73 48.26 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "de98ba5d-c8fa-4b3d-b24f-570752d3203f"))
+(wire (pts (xy 238.76 52.07) (xy 238.76 55.88)) (stroke (width 0) (type default)) (uuid "206f47f0-088b-4689-9bae-1a31f380baf7"))
+(wire (pts (xy 238.76 55.88) (xy 243.84 55.88)) (stroke (width 0) (type default)) (uuid "c31df066-1969-4a83-b009-aeb10c3dd881"))
+(label "AGND" (at 243.84 55.88 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "f46cae64-810a-41dc-b212-ae7bad4eb84b"))
+(symbol (lib_id "EtchASketch:R") (at 264.16 53.34 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d17e7cbe-eb86-48c6-9496-d54f8ef1e05b") (property "Reference" "R7" (at 264.16 41.84 0) (effects (font (size 1 1))))(property "Value" "1k" (at 264.16 43.49 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:R_0805_2012Metric" (at 264.16 53.34 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "979b21fc-f3cb-45d9-af70-a87ea6076d20")) (pin "2" (uuid "fe0eb769-d0b8-4232-8d27-806e3f7de014")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "R7") (unit 1)))))
+(wire (pts (xy 264.16 49.53) (xy 264.16 45.72)) (stroke (width 0) (type default)) (uuid "b58082f5-eee7-4e3c-ac8d-82f309d6e8e2"))
+(wire (pts (xy 264.16 45.72) (xy 269.24 45.72)) (stroke (width 0) (type default)) (uuid "a490b1fe-1609-4422-a8df-6a83901521e1"))
+(label "POT_1V8" (at 269.24 45.72 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "4d827c53-a118-4873-976d-20a60a33cae9"))
+(wire (pts (xy 264.16 57.15) (xy 264.16 60.96)) (stroke (width 0) (type default)) (uuid "7055c7e7-a6d3-4535-a71f-d3137edef475"))
+(wire (pts (xy 264.16 60.96) (xy 269.24 60.96)) (stroke (width 0) (type default)) (uuid "626c160d-f459-41e8-afbf-7aca6efe9dc5"))
+(label "POT_Y_HI" (at 269.24 60.96 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "10d8a400-2ae0-42a5-8551-97aa214f80d0"))
+(symbol (lib_id "EtchASketch:SW_Push") (at 238.76 81.28 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "936f021c-3908-4add-b28c-25f7e1ef9a9a") (property "Reference" "SW2" (at 238.76 74.93 0) (effects (font (size 1 1))))(property "Value" "Color" (at 238.76 76.58000000000001 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:SW_PUSH_6mm" (at 238.76 81.28 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "2bea3f8d-a984-406c-9642-34c5953fd2fe")) (pin "2" (uuid "a09bdb94-cf3c-47ab-9aa4-c39ab30a6e59")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "SW2") (unit 1)))))
+(wire (pts (xy 233.68 81.28) (xy 223.52 81.28)) (stroke (width 0) (type default)) (uuid "a0504b55-1949-4d0d-8b09-7fca118d8493"))
+(label "COLOR_SW" (at 223.52 81.28 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "2b1e70bb-4ac0-4c6a-8027-d7f8604cdbc2"))
+(wire (pts (xy 243.84 81.28) (xy 254.0 81.28)) (stroke (width 0) (type default)) (uuid "d4a73b9d-8153-4428-9177-701b49ba2c73"))
+(label "GND" (at 254.0 81.28 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "5169f900-b27f-42a7-8806-86e6ade6c283"))
+(symbol (lib_id "EtchASketch:R") (at 254.0 99.06 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "598a141c-43e0-4055-afac-d853f1585750") (property "Reference" "R5" (at 254.0 87.56 0) (effects (font (size 1 1))))(property "Value" "10k" (at 254.0 89.21000000000001 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:R_0805_2012Metric" (at 254.0 99.06 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "4c105ef8-1efb-461a-bd82-e67a81bb2b38")) (pin "2" (uuid "b8c0ab52-75f9-4a66-96f9-3ec02d7d01e7")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "R5") (unit 1)))))
+(wire (pts (xy 254.0 95.25) (xy 254.0 91.44)) (stroke (width 0) (type default)) (uuid "ca40a34e-c87d-48c3-ae47-a5564c239211"))
+(wire (pts (xy 254.0 91.44) (xy 259.08 91.44)) (stroke (width 0) (type default)) (uuid "b12c6e6a-0277-4219-8ddd-b67dfe38427f"))
+(label "3V3" (at 259.08 91.44 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "e1e6505e-391d-4a71-ba97-716e496fd1cd"))
+(wire (pts (xy 254.0 102.87) (xy 254.0 106.68)) (stroke (width 0) (type default)) (uuid "5ba57c1d-c758-4a83-8b84-e2147faf7abe"))
+(wire (pts (xy 254.0 106.68) (xy 259.08 106.68)) (stroke (width 0) (type default)) (uuid "47b0e30f-a97e-4d1c-913a-044b98c69e1c"))
+(label "COLOR_SW" (at 259.08 106.68 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "6f1f8278-9011-4b5b-b75d-94f403ca7d97"))
+(text "Buttons are active-low with external 10k pull-ups." (at 165.1 113.03 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "964cbbc7-b8ae-4c95-9632-987188acb7dc"))
+(symbol (lib_id "EtchASketch:R") (at 175.26 127.0 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f933d22e-342e-4df9-af9d-a4ab2790452b") (property "Reference" "R1" (at 175.26 115.5 0) (effects (font (size 1 1))))(property "Value" "1k" (at 175.26 117.15 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:R_0805_2012Metric" (at 175.26 127.0 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "2a4bae8e-0e1f-43db-8f2c-cd095d374c2b")) (pin "2" (uuid "c5d14c91-224c-479c-a8a5-56f6edbadce2")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "R1") (unit 1)))))
+(wire (pts (xy 175.26 123.19) (xy 175.26 119.38)) (stroke (width 0) (type default)) (uuid "42f16d5d-f3f5-49fd-96c7-9e79d30a3e21"))
+(wire (pts (xy 175.26 119.38) (xy 180.34 119.38)) (stroke (width 0) (type default)) (uuid "b79cb0b7-d0c3-46b9-b70f-bc0b9c0a9384"))
+(label "LED_R" (at 180.34 119.38 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "01aa0a1f-f7d9-457a-909c-446d26875042"))
+(wire (pts (xy 175.26 130.81) (xy 175.26 134.62)) (stroke (width 0) (type default)) (uuid "1d83f332-05e5-4bd2-af15-6b635325ee32"))
+(wire (pts (xy 175.26 134.62) (xy 180.34 134.62)) (stroke (width 0) (type default)) (uuid "66ca72fa-03ff-4fb8-b51f-e46b87910b6e"))
+(label "ANODE_R" (at 180.34 134.62 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "60ffbe0b-e5af-47b5-bbb2-66c80526191c"))
+(symbol (lib_id "EtchASketch:LED") (at 175.26 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1bffe4a0-b824-431c-9f57-8ce281d1a6d9") (property "Reference" "D1" (at 175.26 140.97 0) (effects (font (size 1 1))))(property "Value" "Red" (at 175.26 142.62 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:LED_D3.0mm" (at 175.26 147.32 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "ca326ae5-99f5-4c01-b250-be25bb6131aa")) (pin "2" (uuid "abc49cea-dbb6-47f5-a7bb-29ac2a23c800")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "D1") (unit 1)))))
+(wire (pts (xy 171.45 147.32) (xy 161.29 147.32)) (stroke (width 0) (type default)) (uuid "89e05480-2354-4c2e-af05-8acd2734a71b"))
+(label "GND" (at 161.29 147.32 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "5622fbe4-400e-4c04-a990-e843f2add1bc"))
+(wire (pts (xy 179.07 147.32) (xy 189.23 147.32)) (stroke (width 0) (type default)) (uuid "4abfc55b-3741-4689-bd09-096913bd6a73"))
+(label "ANODE_R" (at 189.23 147.32 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "ed39a3b3-d3c0-4a23-a925-c43330629fee"))
+(symbol (lib_id "EtchASketch:R") (at 215.9 127.0 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "553269d7-a47c-4c7e-a9b2-5f12b265d5ee") (property "Reference" "R2" (at 215.9 115.5 0) (effects (font (size 1 1))))(property "Value" "1k" (at 215.9 117.15 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:R_0805_2012Metric" (at 215.9 127.0 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "afef77be-887d-478e-9f4b-06be4dbfeb0c")) (pin "2" (uuid "a697dd8e-16f3-4e7f-9d2e-bd9a7bfe13e1")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "R2") (unit 1)))))
+(wire (pts (xy 215.9 123.19) (xy 215.9 119.38)) (stroke (width 0) (type default)) (uuid "d25d39cb-7ffd-4cac-8477-e8c6c9062725"))
+(wire (pts (xy 215.9 119.38) (xy 220.98 119.38)) (stroke (width 0) (type default)) (uuid "0855c791-54f7-4615-a894-d8a69d73c57f"))
+(label "LED_G" (at 220.98 119.38 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "d7655569-5243-4450-af77-7ca9d814fd1b"))
+(wire (pts (xy 215.9 130.81) (xy 215.9 134.62)) (stroke (width 0) (type default)) (uuid "33c8d783-1778-4dc4-9691-e926bd3abc38"))
+(wire (pts (xy 215.9 134.62) (xy 220.98 134.62)) (stroke (width 0) (type default)) (uuid "c6f59b0f-0882-40c2-8f58-321892a2d621"))
+(label "ANODE_G" (at 220.98 134.62 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "51f10788-e231-422f-826c-e7a1ae1fdfce"))
+(symbol (lib_id "EtchASketch:LED") (at 215.9 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b69cfba6-70ab-4eec-bb47-66ec9d6f44af") (property "Reference" "D2" (at 215.9 140.97 0) (effects (font (size 1 1))))(property "Value" "Green" (at 215.9 142.62 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:LED_D3.0mm" (at 215.9 147.32 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "512bddeb-9edd-4033-8c50-842b69309720")) (pin "2" (uuid "76ecf6e1-0867-458a-b123-cd3e15a49a5e")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "D2") (unit 1)))))
+(wire (pts (xy 212.09 147.32) (xy 201.93 147.32)) (stroke (width 0) (type default)) (uuid "b3006d8f-d77d-4a9a-960e-482b7de2bdbd"))
+(label "GND" (at 201.93 147.32 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "7c365e33-041a-45cc-8581-28ac6e727e62"))
+(wire (pts (xy 219.71 147.32) (xy 229.87 147.32)) (stroke (width 0) (type default)) (uuid "61c46623-3f93-47d5-9ed4-2d7b081ab756"))
+(label "ANODE_G" (at 229.87 147.32 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "ee439d7e-1c1f-4fac-b593-476fde868aeb"))
+(symbol (lib_id "EtchASketch:R") (at 256.54 127.0 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9bde52e7-624b-4ef5-af87-9bfb7920c992") (property "Reference" "R3" (at 256.54 115.5 0) (effects (font (size 1 1))))(property "Value" "1k" (at 256.54 117.15 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:R_0805_2012Metric" (at 256.54 127.0 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "fa9d6ea2-f0c4-42a4-aedb-9fdc25169472")) (pin "2" (uuid "396ec811-f0ab-49e0-9dbe-67287a2a5d5f")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "R3") (unit 1)))))
+(wire (pts (xy 256.54 123.19) (xy 256.54 119.38)) (stroke (width 0) (type default)) (uuid "866c8e25-a153-41b2-83d1-38506bc9540e"))
+(wire (pts (xy 256.54 119.38) (xy 261.62 119.38)) (stroke (width 0) (type default)) (uuid "5b191d09-a836-40f6-bf67-16bd71c3a303"))
+(label "LED_B" (at 261.62 119.38 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "f4f57491-19e1-45ed-909d-af5849618893"))
+(wire (pts (xy 256.54 130.81) (xy 256.54 134.62)) (stroke (width 0) (type default)) (uuid "376d6455-6f76-488d-8ba8-a24316f5161f"))
+(wire (pts (xy 256.54 134.62) (xy 261.62 134.62)) (stroke (width 0) (type default)) (uuid "8595e778-d9b5-4331-80c7-c64b35294687"))
+(label "ANODE_B" (at 261.62 134.62 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "5e56161e-1a16-4f9f-a992-8aa8cd8ec9a4"))
+(symbol (lib_id "EtchASketch:LED") (at 256.54 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4e6d6579-ebcb-48f2-914a-ab9529b2e121") (property "Reference" "D3" (at 256.54 140.97 0) (effects (font (size 1 1))))(property "Value" "Blue" (at 256.54 142.62 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:LED_D3.0mm" (at 256.54 147.32 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "33ae4422-6310-4d2f-a246-5b3d768944af")) (pin "2" (uuid "f005e294-c641-4504-b581-82d8db95208b")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "D3") (unit 1)))))
+(wire (pts (xy 252.73 147.32) (xy 242.57 147.32)) (stroke (width 0) (type default)) (uuid "b45d16be-9e66-4426-a6b9-619652d43428"))
+(label "GND" (at 242.57 147.32 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "63221936-df41-4b85-bc6f-909843731a7c"))
+(wire (pts (xy 260.35 147.32) (xy 270.51 147.32)) (stroke (width 0) (type default)) (uuid "13848470-cfd5-4981-8028-076b408c33a1"))
+(label "ANODE_B" (at 270.51 147.32 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "307a42ba-9d86-401f-9321-33918dd7b90b"))
+(text "USB HOST AND SWITCHED VBUS" (at 21.59 143.51 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "8aeb932f-94a6-461f-8bc0-22fe80b905cb"))
+(symbol (lib_id "EtchASketch:TPS2051C") (at 53.34 162.56 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4ed66b9b-e801-4aaf-a345-eeea37f6ee18") (property "Reference" "U2" (at 53.34 151.13 0) (effects (font (size 1 1))))(property "Value" "TPS2051CDBVR" (at 53.34 152.78 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:SOT-23-5" (at 53.34 162.56 0) (effects (font (size 1 1)) (hide yes))) (pin "5" (uuid "2a77cfe9-c3a3-478e-8dd4-9cc13d7fd3fb")) (pin "4" (uuid "5eca86fe-1fa7-473b-a082-2a946e5196dd")) (pin "2" (uuid "c5d6e55c-0056-44ab-995a-c7405bf8170c")) (pin "1" (uuid "6d4ebe4a-661f-4c56-9c6c-51e3eb4330b3")) (pin "3" (uuid "ed00a448-17f1-4b29-8339-ee27bd626900")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "U2") (unit 1)))))
+(wire (pts (xy 35.56 160.02) (xy 25.4 160.02)) (stroke (width 0) (type default)) (uuid "bfb1791b-513f-4fd4-a4de-59765d39c0a1"))
+(label "USB_IN_5V" (at 25.4 160.02 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "3f147794-196c-4956-9a04-e372368c56bb"))
+(wire (pts (xy 35.56 162.56) (xy 25.4 162.56)) (stroke (width 0) (type default)) (uuid "9d53ee1f-3cf3-45cc-b7bb-67db51739d96"))
+(label "USB_EN" (at 25.4 162.56 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "1075e393-aa3a-4cf4-a6db-0cb15781da35"))
+(wire (pts (xy 35.56 165.1) (xy 25.4 165.1)) (stroke (width 0) (type default)) (uuid "a8e0af14-c7e1-4418-b93f-be50211c6f5b"))
+(label "GND" (at 25.4 165.1 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "4ae564a9-92e3-49f7-a97a-30af63831d71"))
+(wire (pts (xy 71.12 161.29) (xy 81.28 161.29)) (stroke (width 0) (type default)) (uuid "e1d4a7cf-e782-49b1-ba48-a620b78f75b5"))
+(label "USB_VBUS" (at 81.28 161.29 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "7c887c83-cbee-4af1-82c5-3bd9907cf0d7"))
+(no_connect (at 71.12 163.83) (uuid "7f932535-d5bb-406a-8ea5-50f2ea37d360"))
+(symbol (lib_id "EtchASketch:USB_A") (at 116.84 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "aa152138-56ec-47a1-8968-1c18e1acd3b4") (property "Reference" "J1" (at 116.84 152.1 0) (effects (font (size 1 1))))(property "Value" "USB-A host" (at 116.84 153.75 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:USB_A_Kycon_KUSBX-AS1N-B_Horizontal" (at 116.84 165.1 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "23fa10b9-58c0-4f5e-b7a1-bebcb445afeb")) (pin "2" (uuid "d31b42cb-959e-4ce5-812a-dd72e61cb303")) (pin "3" (uuid "0f92df48-d225-4abc-b024-e1a08a883059")) (pin "4" (uuid "7c3d8020-162f-41c8-a5e3-87dc7b9f5a94")) (pin "SH" (uuid "f4f5a625-0084-40c2-b7be-2ab4064c07f3")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "J1") (unit 1)))))
+(wire (pts (xy 124.46 160.02) (xy 134.62 160.02)) (stroke (width 0) (type default)) (uuid "c9d323db-8f27-402d-a3ea-0f838dc71ce1"))
+(label "USB_VBUS" (at 134.62 160.02 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "90601f94-7c8a-4e8b-b253-63831e2e33d3"))
+(wire (pts (xy 124.46 167.64) (xy 134.62 167.64)) (stroke (width 0) (type default)) (uuid "5d2b9732-07c4-4ca9-b40f-09e9895ca35d"))
+(label "USB_D-" (at 134.62 167.64 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "75efa172-8005-436b-8bc6-bb6a53736768"))
+(wire (pts (xy 124.46 165.1) (xy 134.62 165.1)) (stroke (width 0) (type default)) (uuid "cc66ff90-26c1-47cc-a5cd-e651dbc6ad35"))
+(label "USB_D+" (at 134.62 165.1 180) (effects (font (size 1.02 1.02)) (justify right bottom)) (uuid "02b19d15-ff65-4ee9-8f23-e4beff519d46"))
+(wire (pts (xy 116.84 175.26) (xy 116.84 179.07)) (stroke (width 0) (type default)) (uuid "1d960a3f-02be-4fa0-a048-5ad3ce962ff1"))
+(wire (pts (xy 116.84 179.07) (xy 121.92 179.07)) (stroke (width 0) (type default)) (uuid "ebaa2b75-4ee7-4728-aed7-60e245499d4e"))
+(label "GND" (at 121.92 179.07 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "7491278f-8feb-41d8-a401-67b3d4129197"))
+(wire (pts (xy 114.3 175.26) (xy 114.3 181.61)) (stroke (width 0) (type default)) (uuid "b828fd47-bbce-454d-8f58-fda7b6068311"))
+(wire (pts (xy 114.3 181.61) (xy 119.38 181.61)) (stroke (width 0) (type default)) (uuid "99421d79-f6d1-468e-8dcb-92844a8f1236"))
+(label "GND" (at 119.38 181.61 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "d73482d7-4e30-4424-805e-cfb5b669034e"))
+(symbol (lib_id "EtchASketch:C") (at 40.64 182.88 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "90e834b4-7253-4db9-b937-c46e19dd3330") (property "Reference" "C1" (at 40.64 171.38 0) (effects (font (size 1 1))))(property "Value" "0.1uF X7R" (at 40.64 173.03 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:C_0805_2012Metric" (at 40.64 182.88 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "2b5e6488-c364-4cae-8721-15bd6224760e")) (pin "2" (uuid "9053f5c2-740b-45ee-adb1-3cd3b66db2ca")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "C1") (unit 1)))))
+(wire (pts (xy 40.64 179.07) (xy 40.64 175.26)) (stroke (width 0) (type default)) (uuid "d33de0c0-3ea2-41d6-96db-5fba62097062"))
+(wire (pts (xy 40.64 175.26) (xy 45.72 175.26)) (stroke (width 0) (type default)) (uuid "851e6f78-37f8-4dcc-ab66-737a44818933"))
+(label "USB_IN_5V" (at 45.72 175.26 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "07e1616a-f385-4d59-a8d6-caa2b985d515"))
+(wire (pts (xy 40.64 186.69) (xy 40.64 190.5)) (stroke (width 0) (type default)) (uuid "14c83295-78a3-4bda-83be-9a6e523230be"))
+(wire (pts (xy 40.64 190.5) (xy 45.72 190.5)) (stroke (width 0) (type default)) (uuid "34c112bf-e501-47b4-a323-aaa1211e150d"))
+(label "GND" (at 45.72 190.5 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "6358431f-92f7-4078-8cb7-8333f11acda9"))
+(symbol (lib_id "EtchASketch:USB_Bulk_Cap") (at 81.28 182.88 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8664a9d6-a336-48d6-a7fb-ef40639aea81") (property "Reference" "C2" (at 81.28 171.38 0) (effects (font (size 1 1))))(property "Value" "150uF 16V" (at 81.28 173.03 0) (effects (font (size 1 1))))(property "Footprint" "EtchASketch:CP_Elec_6.3x7.7" (at 81.28 182.88 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "328490c9-c1ff-44b7-9b61-1dd8229e195a")) (pin "2" (uuid "764c8bcf-604f-4dff-9490-708e4bb17a35")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "C2") (unit 1)))))
+(wire (pts (xy 81.28 179.07) (xy 81.28 175.26)) (stroke (width 0) (type default)) (uuid "3e800cc2-83ee-4e42-9f2f-735490c3421f"))
+(wire (pts (xy 81.28 175.26) (xy 86.36 175.26)) (stroke (width 0) (type default)) (uuid "b19cf41e-b9db-4533-8d17-88c9b46cdb00"))
+(label "USB_VBUS" (at 86.36 175.26 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "be298218-0891-4643-bb94-cc64700675f1"))
+(wire (pts (xy 81.28 186.69) (xy 81.28 190.5)) (stroke (width 0) (type default)) (uuid "f04e7515-dc2c-4a20-bb70-684c0dc1269b"))
+(wire (pts (xy 81.28 190.5) (xy 86.36 190.5)) (stroke (width 0) (type default)) (uuid "3a534a19-c86f-46fd-93d5-3fb4ca7b06a7"))
+(label "GND" (at 86.36 190.5 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "c39af191-56b4-4aee-9884-a87631e59d38"))
+(symbol (lib_id "EtchASketch:PWR_FLAG") (at 177.8 157.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "b0c258ea-e1af-4bee-b146-f99edff9acf2") (property "Reference" "#FLG01" (at 177.8 151.13 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "PWR_FLAG" (at 177.8 152.78 0) (effects (font (size 1 1))))(property "Footprint" "" (at 177.8 157.48 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "81371117-b6b8-44cf-8ae2-c1137391d0d3")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "#FLG01") (unit 1)))))
+(wire (pts (xy 177.8 157.48) (xy 177.8 161.29)) (stroke (width 0) (type default)) (uuid "4ff00673-2ce3-4f6a-9d41-7faddad8dc65"))
+(wire (pts (xy 177.8 161.29) (xy 182.88 161.29)) (stroke (width 0) (type default)) (uuid "afe726f5-cb6a-4685-ba97-7d20b7d958dc"))
+(label "USB_IN_5V" (at 182.88 161.29 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "e35277c7-49ab-4f79-9eee-4694e24af386"))
+(symbol (lib_id "EtchASketch:PWR_FLAG") (at 213.36 157.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "8993c9d8-cb88-45cd-93cf-18d0709985d2") (property "Reference" "#FLG02" (at 213.36 151.13 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "PWR_FLAG" (at 213.36 152.78 0) (effects (font (size 1 1))))(property "Footprint" "" (at 213.36 157.48 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "db052b2c-1a7b-4f17-babe-6c61a80770df")) (instances (project "EtchASketch" (path "/417bed52-d13b-49a0-a072-4e782f2a746d" (reference "#FLG02") (unit 1)))))
+(wire (pts (xy 213.36 157.48) (xy 213.36 161.29)) (stroke (width 0) (type default)) (uuid "2280daa6-b0c0-40af-8512-d838ac9a498f"))
+(wire (pts (xy 213.36 161.29) (xy 218.44 161.29)) (stroke (width 0) (type default)) (uuid "b8584690-eedb-44b7-a9bc-bba004fa8ddc"))
+(label "GND" (at 218.44 161.29 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "5433f311-3f5a-4cad-b1d8-35a27b508389"))
+(text "Supply 5 V at the PocketBeagle USB input." (at 101.6 187.96 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "ad25d7ff-16ef-4ab2-ae42-0ac61f4240fa"))
+(text "Knobs use the PocketBeagle ADC reference and return." (at 101.6 191.77 0) (effects (font (size 1.05 1.05)) (justify left)) (uuid "39f94ef5-7097-4758-bdfb-98d6737cc71f"))
+(polyline (pts (xy 21.59 30.48) (xy 143.51 30.48)) (stroke (width 0.2) (type default)) (fill (type none)) (uuid "0e43e637-efea-4ff9-a719-34c1b125aa9b"))
+(polyline (pts (xy 161.29 30.48) (xy 274.32 30.48)) (stroke (width 0.2) (type default)) (fill (type none)) (uuid "fd0b2699-0366-43bd-bbd8-2c518df259df"))
+(polyline (pts (xy 21.59 138.43) (xy 146.05 138.43)) (stroke (width 0.2) (type default)) (fill (type none)) (uuid "20506b3d-44bd-4f10-8859-4594378a3388"))
+(sheet_instances (path "/" (page "1")))
+)
