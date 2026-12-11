@@ -1,0 +1,14 @@
+Designator,Manufacturer,MPN,Quantity,Description,Assembly proposal
+C1,Murata,GRM21BR71H104KA01L,1,0.1 uF 50 V X7R ceramic capacitor 0805,Populate
+C2,Nichicon,UWD1C151MCL1GS,1,150 uF 16 V polarized capacitor 6.3 x 7.7 mm SMD,Populate
+D1,Kingbright,WP710A10ID,1,Red diffused 3 mm LED,Hand fit
+D2,Kingbright,WP710A10GD,1,Green diffused 3 mm LED,Hand fit
+D3,Kingbright,WP710A10QBC/D,1,Blue 3 mm LED,Hand fit
+DS1,Adafruit,1770,1,2.8-inch ILI9341 SPI TFT breakout,Hand fit
+J1,Kycon,KUSBX-AS1N-B,1,Right-angle USB-A through-hole receptacle,Hand fit
+"R1,R2,R3,R6,R7",Yageo,RC0805FR-071KL,5,1 kOhm 1% resistor 0805,Populate
+"R4,R5",Yageo,RC0805FR-0710KL,2,10 kOhm 1% resistor 0805,Populate
+"RV1,RV2",Bourns,PTV09A-1220F-B103,2,10 kOhm linear 20 mm flat shaft potentiometer with center detent,Hand fit
+"SW1,SW2",Omron,B3F-1000,2,6 mm normally open tactile switch through-hole,Hand fit
+U1,BeagleBoard.org,POCKETBEAGLE,1,Original PocketBeagle module,Hand fit
+U2,Texas Instruments,TPS2051CDBVR,1,500 mA active-high USB power switch SOT-23-5,Populate
